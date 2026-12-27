@@ -2,6 +2,8 @@
 
 **Задачи, Бележки, Календар, Майндмап и Тефтерче в една програма, която стои на твоя компютър или сървър.** Данните ти са само при теб: няма акаунт, няма облак, няма реклами.
 
+**[Виж страницата с видеата / See the page with videos](https://eddiekoysie-cmd.github.io/mozaika/)**
+
 *[English below](#english)*
 
 ## Инсталиране
@@ -21,7 +23,7 @@ curl -fsSL https://raw.githubusercontent.com/eddiekoysie-cmd/mozaika/main/instal
 
 ## На телефона
 1. Инсталирай [Tailscale](https://tailscale.com/download) на машината с Мозайка и на телефона и влез с един и същ акаунт.
-2. На машината пусни командата `phone` (виж по-долу). Показва адрес и QR код.
+2. На машината отвори Настройки → Телефон. Там са адресът и QR кодът.
 3. Отвори адреса на телефона и го добави към началния екран.
 
 Телефонът се свързва само докато машината е будна.
@@ -60,7 +62,7 @@ curl -fsSL https://raw.githubusercontent.com/eddiekoysie-cmd/mozaika/main/instal
 ```
 It asks for a language and where to run: **on this machine** (http://localhost:8400, starts by itself) or **on your own Linux server** over SSH. You choose a password when you first open it. No administrator rights needed, about 250 MB. Windows 10/11, macOS 13 or newer, Linux (x86 and ARM).
 
-**On the phone:** install [Tailscale](https://tailscale.com/download) on both devices, run the `phone` command on the machine and open the address or QR code it shows. The phone connects only while the machine is awake.
+**On the phone:** install [Tailscale](https://tailscale.com/download) on both devices, then open Settings → Phone on the machine: the address and QR code are there. The phone connects only while the machine is awake.
 
 **Commands:** `open`, `status`, `restart`, `password`, `backup file.zip`, `phone`, `uninstall`; the table above shows where the program is on each system.
 
