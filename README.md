@@ -13,7 +13,7 @@ irm https://raw.githubusercontent.com/eddiekoysie-cmd/mozaika/main/install.ps1 |
 ```
 **Mac и Linux:** отвори Terminal и постави:
 ```sh
-curl -fsSL https://raw.githubusercontent.com/eddiekoysie-cmd/mozaika/main/install.sh | sh
+curl -fsSL --retry 3 https://raw.githubusercontent.com/eddiekoysie-cmd/mozaika/main/install.sh | sh
 ```
 Ще те попита за език и къде да работи:
 - **На тази машина:** отваря се само от нея, на http://localhost:8400, и тръгва сама при включване.
@@ -26,7 +26,9 @@ curl -fsSL https://raw.githubusercontent.com/eddiekoysie-cmd/mozaika/main/instal
 2. На машината отвори Настройки → Телефон. Там са адресът и QR кодът.
 3. Отвори адреса на телефона и го добави към началния екран.
 
-Телефонът се свързва само докато машината е будна.
+4. За напомняния на заключения екран: Настройки → Известия. Сроковете може да се виждат и в календара на телефона: Настройки → Линк за календара.
+
+Телефонът се свързва само докато машината е будна; ако тя спи, напомнянията идват при събуждането ѝ.
 
 ## Команди
 | | |
@@ -58,11 +60,11 @@ irm https://raw.githubusercontent.com/eddiekoysie-cmd/mozaika/main/install.ps1 |
 ```
 **Mac and Linux:** open Terminal and paste
 ```sh
-curl -fsSL https://raw.githubusercontent.com/eddiekoysie-cmd/mozaika/main/install.sh | sh
+curl -fsSL --retry 3 https://raw.githubusercontent.com/eddiekoysie-cmd/mozaika/main/install.sh | sh
 ```
 It asks for a language and where to run: **on this machine** (http://localhost:8400, starts by itself) or **on your own Linux server** over SSH. You choose a password when you first open it. No administrator rights needed, about 250 MB. Windows 10/11, macOS 13 or newer, Linux (x86 and ARM).
 
-**On the phone:** install [Tailscale](https://tailscale.com/download) on both devices, then open Settings → Phone on the machine: the address and QR code are there. The phone connects only while the machine is awake.
+**On the phone:** install [Tailscale](https://tailscale.com/download) on both devices, then open Settings → Phone on the machine: the address and QR code are there. For reminders on the lock screen, turn on Settings → Notifications; Settings → Calendar link shows due dates in the phone’s calendar. The phone connects only while the machine is awake, and reminders wait until it is.
 
 **Commands:** `open`, `status`, `restart`, `password`, `backup file.zip`, `phone`, `uninstall`; the table above shows where the program is on each system.
 

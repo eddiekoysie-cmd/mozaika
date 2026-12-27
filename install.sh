@@ -1,5 +1,5 @@
 #!/bin/sh
-# Mozaika / Мозайка: Mac & Linux.  curl -fsSL https://raw.githubusercontent.com/eddiekoysie-cmd/mozaika/main/install.sh | sh
+# Mozaika / Мозайка: Mac & Linux.  curl -fsSL --retry 3 https://raw.githubusercontent.com/eddiekoysie-cmd/mozaika/main/install.sh | sh
 # Options: --server (this machine is a server), --lang bg|en, --yes (no questions)
 set -eu
 RAW="https://raw.githubusercontent.com/eddiekoysie-cmd/mozaika/main/install.sh"
@@ -22,7 +22,7 @@ main() {
     if [ "$a" = 2 ]; then
       say "Адрес на сървъра, например ivan@192.168.1.20:" "Server address, for example john@192.168.1.20:"; read -r host </dev/tty
       case "$host" in ""|-*|*[!A-Za-z0-9@._:%-]*) die "Bad address / Невалиден адрес";; esac
-      exec ssh -t "$host" "curl -fsSL '$RAW' | sh -s -- --server --lang $LANG_" </dev/tty
+      exec ssh -t "$host" "curl -fsSL --retry 3 '$RAW' | sh -s -- --server --lang $LANG_" </dev/tty
     fi
   fi
 

@@ -16,7 +16,7 @@
     if ((Read-Host '[1]') -eq '2') {
       Say 'Адрес на сървъра, например ivan@192.168.1.20:' 'Server address, for example john@192.168.1.20:'; $h = Read-Host
       if ($h -notmatch '^[A-Za-z0-9][A-Za-z0-9@._:%-]*$') { throw 'Bad address / Невалиден адрес' }
-      ssh -t $h "curl -fsSL '$raw' | sh -s -- --server --lang $lang"; return
+      ssh -t $h "curl -fsSL --retry 3 '$raw' | sh -s -- --server --lang $lang"; return
     }
   }
   $arm = $env:PROCESSOR_ARCHITECTURE -eq 'ARM64' -or $env:PROCESSOR_ARCHITEW6432 -eq 'ARM64'
