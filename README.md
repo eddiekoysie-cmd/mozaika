@@ -1,0 +1,69 @@
+# Мозайка / Mozaika
+
+**Задачи, Бележки, Календар, Майндмап и Тефтерче в една програма, която стои на твоя компютър или сървър.** Данните ти са само при теб: няма акаунт, няма облак, няма реклами.
+
+*[English below](#english)*
+
+## Инсталиране
+**Windows:** отвори PowerShell (Start → напиши `powershell`) и постави:
+```powershell
+irm https://raw.githubusercontent.com/eddiekoysie-cmd/mozaika/main/install.ps1 | iex
+```
+**Mac и Linux:** отвори Terminal и постави:
+```sh
+curl -fsSL https://raw.githubusercontent.com/eddiekoysie-cmd/mozaika/main/install.sh | sh
+```
+Ще те попита за език и къде да работи:
+- **На тази машина:** отваря се само от нея, на http://localhost:8400, и тръгва сама при включване.
+- **На мой сървър с Linux:** свързва се през SSH и я инсталира там.
+
+При първото отваряне избираш парола. Не са нужни администраторски права, заема около 250 MB. Windows 10/11, macOS 13 или по-нова, Linux (x86 и ARM).
+
+## На телефона
+1. Инсталирай [Tailscale](https://tailscale.com/download) на машината с Мозайка и на телефона и влез с един и същ акаунт.
+2. На машината пусни командата `phone` (виж по-долу). Показва адрес и QR код.
+3. Отвори адреса на телефона и го добави към началния екран.
+
+Телефонът се свързва само докато машината е будна.
+
+## Команди
+| | |
+|---|---|
+| Windows | `& "$env:LOCALAPPDATA\Mozaika\mozaika.cmd" help` |
+| Mac | `~/Library/Application\ Support/Mozaika/mozaika help` |
+| Linux | `~/.local/share/mozaika/mozaika help` |
+
+`open`, `status`, `restart`, `password` (забравена парола), `backup файл.zip`, `phone`, `uninstall` (данните остават, освен ако не кажеш друго).
+
+## Обновления и архив
+- **Обновления:** Настройки → Обновления. Всяка версия е подписана; ако новата не тръгне, старата се връща сама заедно с данните.
+- **Архив:** Настройки → Архив. Свали си файл и го пази на друго място: нощните копия са на същата машина.
+
+## Проблем или идея?
+[Пиши тук](https://github.com/eddiekoysie-cmd/mozaika/issues/new?template=report.yml) или от Настройки → „Съобщи за проблем или идея“. Докладите са публични, затова не слагай лични данни.
+
+---
+
+## English
+**Tasks, Notes, Calendar, Mind map and a money Ledger in one program that lives on your own computer or server.** Your data stays with you: no account, no cloud, no ads.
+
+**Windows:** open PowerShell and paste
+```powershell
+irm https://raw.githubusercontent.com/eddiekoysie-cmd/mozaika/main/install.ps1 | iex
+```
+**Mac and Linux:** open Terminal and paste
+```sh
+curl -fsSL https://raw.githubusercontent.com/eddiekoysie-cmd/mozaika/main/install.sh | sh
+```
+It asks for a language and where to run: **on this machine** (http://localhost:8400, starts by itself) or **on your own Linux server** over SSH. You choose a password when you first open it. No administrator rights needed, about 250 MB. Windows 10/11, macOS 13 or newer, Linux (x86 and ARM).
+
+**On the phone:** install [Tailscale](https://tailscale.com/download) on both devices, run the `phone` command on the machine and open the address or QR code it shows. The phone connects only while the machine is awake.
+
+**Commands:** `open`, `status`, `restart`, `password`, `backup file.zip`, `phone`, `uninstall`; the table above shows where the program is on each system.
+
+**Updates:** Settings → Updates. Every version is signed, and if a new one does not start, the old one comes back with your data. **Backup:** Settings → Backup; keep the file somewhere else, because nightly copies are on the same machine.
+
+**Problem or idea?** [Write here](https://github.com/eddiekoysie-cmd/mozaika/issues/new?template=report.yml). Reports are public, so leave personal data out.
+
+---
+Free for personal use: [LICENSE](LICENSE). Third-party parts: [THIRD_PARTY.md](THIRD_PARTY.md).

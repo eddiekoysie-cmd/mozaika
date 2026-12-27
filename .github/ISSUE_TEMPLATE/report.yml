@@ -1,0 +1,22 @@
+name: Проблем или идея / Problem or idea
+description: Нещо не работи или липсва / Something is broken or missing
+body:
+  - type: markdown
+    attributes: { value: "Докладът е публичен: не слагай лични данни, пароли или суми. / This report is public: leave out personal data, passwords and amounts." }
+  - type: dropdown
+    id: kind
+    attributes: { label: "Какво е? / What is it?", options: ["Проблем / Problem", "Идея / Idea"] }
+    validations: { required: true }
+  - type: textarea
+    id: what
+    attributes: { label: "Опиши го / Describe it", description: "Какво направи, какво очакваше и какво стана. Снимка помага. / What you did, what you expected and what happened. A screenshot helps." }
+    validations: { required: true }
+  - type: input
+    id: section
+    attributes: { label: "Раздел / Section" }
+  - type: input
+    id: version
+    attributes: { label: "Версия / Version" }
+  - type: input
+    id: system
+    attributes: { label: "Система / System" }
