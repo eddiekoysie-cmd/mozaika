@@ -35,6 +35,9 @@ curl -fsSL https://raw.githubusercontent.com/eddiekoysie-cmd/mozaika/main/instal
 
 `open`, `status`, `restart`, `password` (забравена парола), `backup файл.zip`, `phone`, `uninstall` (данните остават, освен ако не кажеш друго).
 
+## Помощ
+В програмата: бутонът „?“ горе вдясно или Настройки → Помощ. Има кратки видеа за всеки раздел и работи без интернет.
+
 ## Обновления и архив
 - **Обновления:** Настройки → Обновления. Всяка версия е подписана; ако новата не тръгне, старата се връща сама заедно с данните.
 - **Архив:** Настройки → Архив. Свали си файл и го пази на друго място: нощните копия са на същата машина.
@@ -60,6 +63,8 @@ It asks for a language and where to run: **on this machine** (http://localhost:8
 **On the phone:** install [Tailscale](https://tailscale.com/download) on both devices, run the `phone` command on the machine and open the address or QR code it shows. The phone connects only while the machine is awake.
 
 **Commands:** `open`, `status`, `restart`, `password`, `backup file.zip`, `phone`, `uninstall`; the table above shows where the program is on each system.
+
+**Help:** the “?” button at the top right, or Settings → Help, with short videos for every section. It works without internet.
 
 **Updates:** Settings → Updates. Every version is signed, and if a new one does not start, the old one comes back with your data. **Backup:** Settings → Backup; keep the file somewhere else, because nightly copies are on the same machine.
 
