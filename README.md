@@ -41,7 +41,7 @@ curl -fsSL https://raw.githubusercontent.com/eddiekoysie-cmd/mozaika/main/instal
 В програмата: бутонът „?“ горе вдясно или Настройки → Помощ. Има кратки видеа за всеки раздел и работи без интернет.
 
 ## Обновления и архив
-- **Обновления:** Настройки → Обновления. Всяка версия е подписана; ако новата не тръгне, старата се връща сама заедно с данните.
+- **Обновления:** Настройки → Обновления. Мозайка сама казва, когато има нова версия. Всяка е подписана, а преди обновяване се прави и проверява копие на данните. Ако новата не тръгне, старата се връща сама заедно с тях.
 - **Архив:** Настройки → Архив. Свали си файл и го пази на друго място: нощните копия са на същата машина.
 
 ## Проблем или идея?
@@ -68,7 +68,7 @@ It asks for a language and where to run: **on this machine** (http://localhost:8
 
 **Help:** the “?” button at the top right, or Settings → Help, with short videos for every section. It works without internet.
 
-**Updates:** Settings → Updates. Every version is signed, and if a new one does not start, the old one comes back with your data. **Backup:** Settings → Backup; keep the file somewhere else, because nightly copies are on the same machine.
+**Updates:** Settings → Updates. Mozaika tells you when there is a new version. Every version is signed, and your data is copied and the copy checked before an update. If a new version does not start, the old one comes back with your data. **Backup:** Settings → Backup; keep the file somewhere else, because nightly copies are on the same machine.
 
 **Problem or idea?** [Write here](https://github.com/eddiekoysie-cmd/mozaika/issues/new?template=report.yml). Reports are public, so leave personal data out.
 
