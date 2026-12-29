@@ -23,7 +23,7 @@ curl -fsSL --retry 3 https://raw.githubusercontent.com/eddiekoysie-cmd/mozaika/m
 
 ## На телефона
 1. Инсталирай [Tailscale](https://tailscale.com/download) на машината с Мозайка и на телефона и влез с един и същ акаунт.
-2. На машината отвори Настройки → Телефон. Там са адресът и QR кодът.
+2. На машината отвори Настройки → Телефон и икони. Там са адресът и QR кодът.
 3. Отвори адреса на телефона и го добави към началния екран.
 
 4. За напомняния на заключения екран: Настройки → Известия. Сроковете може да се виждат и в календара на телефона: Настройки → Задачите в календара на телефона.
@@ -44,7 +44,7 @@ curl -fsSL --retry 3 https://raw.githubusercontent.com/eddiekoysie-cmd/mozaika/m
 
 ## Обновления и архив
 - **Обновления:** Настройки → Обновления. Мозайка сама казва, когато има нова версия. Всяка е подписана, а преди обновяване се прави и проверява копие на данните. Ако новата не тръгне, старата се връща сама заедно с тях.
-- **Архив:** Настройки → Архив. Свали си файл и го пази на друго място: нощните копия са на същата машина.
+- **Архив:** Настройки → Архив. Всяка нощ се прави копие на същата машина. Оттам може да включиш и второ, в OneDrive, Google Drive, Dropbox, iCloud Drive или друга папка, а един файл си сваляш, когато решиш.
 
 ## Проблем или идея?
 [Пиши тук](https://github.com/eddiekoysie-cmd/mozaika/issues/new?template=report.yml) или от Настройки → „Съобщи за проблем или идея“. Докладите са публични, затова не слагай лични данни.
@@ -64,7 +64,9 @@ curl -fsSL --retry 3 https://raw.githubusercontent.com/eddiekoysie-cmd/mozaika/m
 ```
 It asks for a language and where to run: **on this machine** (http://localhost:8400, starts by itself) or **on your own Linux server** over SSH. You choose a password when you first open it. No administrator rights needed, about 250 MB. Windows 10/11, macOS 13 or newer, Linux (x86 and ARM).
 
-**On the phone:** install [Tailscale](https://tailscale.com/download) on both devices, then open Settings → Phone on the machine: the address and QR code are there. For reminders on the lock screen, turn on Settings → Notifications; Settings → Tasks in the phone’s calendar shows due dates in the phone’s calendar. The phone connects only while the machine is awake, and reminders wait until it is.
+**On the phone:** install [Tailscale](https://tailscale.com/download) on both devices, then open Settings → Phone and icons on the machine: the address and QR code are there. For reminders on the lock screen, turn on Settings → Notifications; Settings → Tasks in the phone’s calendar shows due dates in the phone’s calendar. The phone connects only while the machine is awake, and reminders wait until it is.
+
+**Backup:** a copy is made every night on the same machine. In Settings → Backup you can add a second one in OneDrive, Google Drive, Dropbox, iCloud Drive or another folder, or download a single file at any time.
 
 **Commands:** `open`, `status`, `restart`, `password`, `backup file.zip`, `phone`, `uninstall`; the table above shows where the program is on each system.
 
